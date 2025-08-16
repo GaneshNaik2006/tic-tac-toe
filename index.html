@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIC-TAC-TOE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="msgcontainer hide">
+        <div class="msg">WINNER</div>
+        <button id="newbtn">New Game</button>
+     
+    </div>
+    <main>
+        <h1 >TIC TAC TOE</h1>
+        <div ><label for="player1">Player 1 (O):</label>
+            <input type="text" id="player1" placeholder="Enter Player 1 Name">
+            <label for="player2">Player 2 (X):</label>
+            <input type="text" id="player2" placeholder="Enter Player 2 Name"></div>
+        <div class="container">
+                 
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+            </div>
+            <div class="turn-indicator"></div>
+        </div>
+        <h4></h4>
+        <button  id="startbtn">Start Game</button>
+        <button id="restartbtn">Restart Game</button>
+        <p id="instuction">Game Instruction :fill the player names.click start button .touch the boxes  and play the game .</p>
+        <div id="name">Created by Ganesh Naik @-IIT BBS</div>
+    </main>
+    <audio id="clickSound" src="assests/mouse-click-sound-233951.mp3"></audio>
+    <audio id="winSound" src="assests/winning-218995.mp3"></audio>                
+    <script src="script.js"></script>
+</body>
+</html>
+

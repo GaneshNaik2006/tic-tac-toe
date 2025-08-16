@@ -1,0 +1,170 @@
+/* Reset margins and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: beige;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    height: 90vh;
+    
+    
+    padding: 10px;
+    
+}
+
+#player1, #player2 {
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 4px 8px;
+    color: black;
+    font-size: 1rem;
+}
+
+.game {
+    width: 90vw;
+    max-width: 600px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    margin: 20px 0;
+}
+
+.box {
+    height: 28vw;
+    max-height: 120px;
+    width: 28vw;
+    max-width: 120px;
+    background-color: white;
+    font-size: 5vw;
+    text-align: center;
+    border-radius: 10px;
+    border: none;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+#startbtn, #restartbtn, #newbtn {
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: black;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    margin: 5px;
+}
+
+#startbtn:hover {
+    background-color: green;
+}
+
+#restartbtn:hover {
+    background-color: aquamarine;
+}
+
+#newbtn:hover {
+    background-color: coral;
+}
+
+.msgcontainer {
+    margin-bottom: 20px;
+}
+
+.msg {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.hide {
+    display: none;
+}
+
+.xbox {
+    background: linear-gradient(to right, #ff7e5f, #feb47b);
+}
+
+.obox {
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+}
+
+#instuction {
+    margin-top: 20px;
+    color: black;
+    font-size: 1rem;
+    text-align: center;
+    padding: 10px;
+}
+
+#name {
+    margin-top: 5px;
+    color: red;
+    font-size: 0.8rem;
+    text-align: right;
+    width: 90%;
+}
+
+/* Responsive styles for devices with smaller screens */
+@media (max-width: 768px) {
+    .box {
+        height: 22vw;
+        width: 22vw;
+        font-size: 4vw;
+    }
+
+    #startbtn, #restartbtn, #newbtn {
+        font-size: 0.9rem;
+        padding: 8px 16px;
+    }
+
+    .msg {
+        font-size: 1.2rem;
+    }
+
+    #instuction {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 430px) {
+    .box {
+        height: 24vw;
+        width: 24vw;
+        font-size: 3.5vw;
+    }
+
+    #player1, #player2 {
+        font-size: 0.8rem;
+        padding: 2px 4px;
+    }
+
+    #startbtn, #restartbtn, #newbtn {
+        font-size: 0.8rem;
+        padding: 6px 12px;
+    }
+
+    .msg {
+        font-size: 1rem;
+    }
+
+    #name {
+        font-size: 0.7rem;
+        margin: 0;
+    }
+}

@@ -1,0 +1,141 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      color: white;
+    }
+
+    html, body {
+      height: 100%;
+      width: 100%;
+      background-color: #000814;
+      font-family: Arial, sans-serif;
+    }
+
+    main {
+      height: 100%;
+      width: 100%;
+    }
+    
+    .game_container {
+      height: 100%;
+      width: 90vw;
+      max-width: 600px;
+      margin: 0 auto;
+      background-color: #0D0F3A;
+      padding: 2rem 1rem;
+      border-radius: 1rem;
+    }
+    .winning{
+        display:none;
+    }
+    .show{
+        display:flex;
+        flex-direction: column;
+        height:40vh;
+        max-width: 600px;
+        width:100%;
+        justify-content: center;
+        align-items: center;
+        padding:1.5rem;
+        gap: 1rem;
+    }
+    .msg{
+        font-size:2rem;
+    }
+    h1 {
+      text-align: center;
+      line-height: 2.5;
+      font-size: clamp(1.5rem, 5vw, 2rem);
+    }
+
+    .labels {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    label {
+      font-size: clamp(0.9rem, 2.5vw, 1.2rem);
+      text-align: center;
+    }
+
+    input {
+      padding: 0.5rem 0.75rem;
+      border-radius: 1rem;
+      border: none;
+      margin-top: 0.5rem;
+      width: 100%;
+      max-width: 250px;
+      color:black;
+    }
+    .turnindicator{
+      display:block;
+      font-size: 1.5rem;
+      max-width: 300px;
+      padding:10px;
+      width:100%;
+      margin: 1rem auto;
+      
+      
+    }
+    .hide{
+      display:none;
+    }
+
+    .boxes {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:1rem;
+      width: 100%;
+      max-width: 300px;
+      margin: 0 auto 2rem;
+    }
+
+    .boxes button {
+      aspect-ratio: 1 / 1;
+      background-color: #001F2F;
+      border: 2px solid #00FFFF;
+      box-shadow: 0 0 12px #00FFFF, 0 0 20px #00FFFF;
+      border-radius: 12px;
+      transition: transform 0.3s ease;
+      font-size: 3rem;
+    }
+
+    .boxes button:hover {
+      transform: scale(1.1);
+    }
+
+    .reset_start {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      background-color: #00FFFF;
+      padding: 0.5rem 1rem;
+      border-radius: 12px;
+      border: none;
+      font-size: clamp(0.9rem, 2.5vw, 1rem);
+      cursor: pointer;
+      color: black;
+      transition: background-color 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #224b60;
+      color: white;
+    }
+    .gameinst{
+      margin:2rem auto;
+      font-size: 1rem;
+      color:white;
+    }
+    span{
+      color:red;
+    }
